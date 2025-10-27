@@ -22,3 +22,4 @@ def callback(call):
         bot.send_message(call.message.chat.id, "Я тестовий бот, написаний на Python.")
 
 bot.polling()
+#
